@@ -22,14 +22,7 @@ This hands-on lab ships a working KQL detection that flags Callers (users/apps) 
 - **NIST 800‑61** aligned incident workflow (analyze → contain → recover → lessons learned)
 - Clear **Sentinel analytics rule** configuration and entity mappings
 
-## Architecture
-```mermaid
-flowchart LR
-  A[Azure Resource Manager] -->|Activity Logs| B[AzureActivity (Log Analytics)]
-  B --> C[Microsoft Sentinel Analytics Rule]
-  C --> D[Alert]
-  D --> E[Incident]
-  E --> F[Investigation & Response]
+
 ```
 
 ---
